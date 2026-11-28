@@ -1,6 +1,7 @@
 # ABIDE I institution-held-out connectomics
 
-Release candidate prepared for author review on 17 November 2026.
+Scientific package prepared on 17 November 2026.
+AI disclosure correction published on 28 November 2026.
 Author: Ömer Faruk Candal, Independent Researcher, Samsun, Türkiye.
 ORCID: https://orcid.org/0000-0001-9451-4173
 
@@ -114,9 +115,15 @@ and the Preprocessed Connectomes Project. Original ABIDE resource support
 is acknowledged by the data providers. This does not imply financial support
 to the present author.
 
-ChatGPT Work (OpenAI) assisted with code development, cloud execution,
-checking, interpretation support, literature retrieval, figure preparation,
-and writing. Exact historical model identifiers and product build numbers
-were not retained in the supplied analysis archive. The archived Python
-environment is not an AI model-version record. Authors remain responsible
-for scientific review. See docs/AI_USE_RECORD.json.
+Use of generative AI: ChatGPT (OpenAI) was used solely to assist with manuscript writing and language refinement, including improving academic clarity, grammar, readability, organization, and the wording of the literature review and other manuscript sections. All AI-assisted textual suggestions were reviewed and revised by the author. The author retains full responsibility for the accuracy of references, scientific content, methodology, data integrity, results, interpretation, and final approval of the manuscript.
+
+This declaration follows the author's clarification of 28 November 2026 and
+the supplied final manuscript. It supersedes the previous broader attribution
+in this documentation. The correction is based on the author's account; the
+original AI session records were not supplied for independent verification.
+See docs/AI_USE_RECORD.json and docs/AI_DISCLOSURE_CORRECTION_2026-11-28.md.
+
+The AI-assisted editorial and aggregate consistency review performed on
+28 November 2026 is recorded separately in
+docs/VERIFICATION_SCOPE_2026-11-28.md. That review is not independent human
+scientific validation or a repeat of the original model fitting.

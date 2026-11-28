@@ -1,31 +1,45 @@
 {
-  "prepared_date": "2026-11-17",
+  "original_record_prepared_date": "2026-11-17",
+  "record_revision_date": "2026-11-28",
+  "record_status": "author-clarified disclosure correction published on main on 2026-11-28",
+  "declaration_basis": "author statement and supplied final manuscript",
   "provider": "OpenAI",
-  "product": "ChatGPT Work",
+  "product": "ChatGPT",
+  "exact_historical_model_identifier": null,
+  "exact_product_build": null,
+  "model_version_status": "unverified; no exact historical model identifier supplied",
+  "source_manuscript": "ABIDE_Frontiers_Final_Manuscript(1).docx",
+  "source_manuscript_sha256": "4ec4a70b05c4ac699c33533d73e28555f5f13a6fdce5404ae5f79e1caaaf4589",
+  "source_location": "Acknowledgments and use of artificial intelligence; paragraph 116 in the supplied DOCX body",
+  "exact_manuscript_declaration": "Use of generative AI: ChatGPT (OpenAI) was used solely to assist with manuscript writing and language refinement, including improving academic clarity, grammar, readability, organization, and the wording of the literature review and other manuscript sections. All AI-assisted textual suggestions were reviewed and revised by the author. The author retains full responsibility for the accuracy of references, scientific content, methodology, data integrity, results, interpretation, and final approval of the manuscript.",
+  "uses": [
+    "manuscript writing assistance",
+    "language refinement",
+    "academic clarity, grammar, readability and organization",
+    "wording of the literature review and other manuscript sections"
+  ],
+  "author_correction": "The author states that the previous broader attribution in repository documentation was incorrect and requests alignment with the supplied final manuscript.",
+  "historical_record": {
+    "repository_commit": "e0b71dc55f95a91c89c81aaa0a779645a3858151",
+    "path": "docs/AI_USE_RECORD.json",
+    "sha256": "731a414fc70c785b6160f181dad2b8324387654aeb52d1c27e0e8effd6d8b5f9",
+    "status": "superseded attribution; preserved in repository history and original supplied archive"
+  },
   "analysis_archive_date": "2026-11-16",
-  "current_manuscript_work_dates": [
+  "historically_recorded_manuscript_work_dates": [
     "2026-11-16",
     "2026-11-17"
   ],
-  "exact_historical_model_identifier": null,
-  "exact_product_build": null,
-  "model_version_status": "not retained in supplied archive; requires historical session/product evidence",
-  "uses": [
-    "code development",
-    "cloud Python execution assistance",
-    "analysis verification",
-    "literature discovery",
-    "interpretation support",
-    "figure preparation",
-    "manuscript drafting and revision"
-  ],
   "verified_execution_platform": "cloud Python scripts and in-process IPython notebook execution",
   "google_colab_execution_status": "not established; supplied notebook explicitly states that its optional Colab Drive-export cell was not executed",
-  "source_evidence": [
+  "historical_execution_evidence_references": [
     "provenance/software_environment.json",
     "original notebook metadata inspected in private source archive",
     "original notebook introductory markdown and optional Colab export cell inspected"
   ],
+  "execution_record_scope": "Historical computing-platform fields are retained verbatim from the earlier record. They do not establish generative AI involvement. The private source archive referenced by that record was not supplied for this correction.",
   "authorship": "sole human author confirmed by author; AI is not an author",
-  "human_final_review": "pending explicit final approval of complete manuscript"
+  "textual_suggestions_review": "The author states in the supplied manuscript that all AI-assisted textual suggestions were reviewed and revised by the author.",
+  "human_final_review": "Final author approval of the complete revised submission and independent scientific verification remain unresolved in the supplied evidence; this documentation correction does not certify their completion.",
+  "current_editorial_review_record": "docs/VERIFICATION_SCOPE_2026-11-28.md"
 }

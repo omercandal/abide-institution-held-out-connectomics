@@ -1,5 +1,8 @@
 {
-  "status": "public research package; original code licensed MIT",
+  "status": "public research package; editorial AI-disclosure correction published on 2026-11-28; original code licensed MIT",
+  "base_repository_commit": "e0b71dc55f95a91c89c81aaa0a779645a3858151",
+  "prepared_date": "2026-11-28",
+  "changes": "Author-clarified AI disclosure, dated correction and verification-scope records, regenerated integrity metadata. Scientific material unchanged.",
   "files": [
     {
       "path": ".gitignore",
@@ -23,8 +26,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6032,
-      "sha256": "e24f95a9f26598d03405fee36fad450acfa5da49f62951645977fb08dd024049"
+      "bytes": 6813,
+      "sha256": "dd86ff879473feac77e370b83659cdfd400aa99d072233788ddd406ab0b40d06"
     },
     {
       "path": "aggregate_results/algorithm_comparisons.csv",
@@ -102,14 +105,24 @@
       "sha256": "bc26a90873cbd2ff581e98c43d7c582de709ff160613eea97dbb2ba431eaab00"
     },
     {
+      "path": "docs/AI_DISCLOSURE_CORRECTION_2026-11-28.md",
+      "bytes": 2808,
+      "sha256": "b3449716d918e18e80c6af1bbaedba4981233ce40f74f750436683e1df84aef7"
+    },
+    {
       "path": "docs/AI_USE_RECORD.json",
-      "bytes": 1263,
-      "sha256": "731a414fc70c785b6160f181dad2b8324387654aeb52d1c27e0e8effd6d8b5f9"
+      "bytes": 3466,
+      "sha256": "9bf41e2ba493747a2f7f8ee87cae1e995b23fb39aeadfa4bfbb3a8d3b5f44767"
     },
     {
       "path": "docs/RELEASE_APPROVAL.md",
-      "bytes": 661,
-      "sha256": "d53b0447fe85398d5aeb893ba4c0c5051f7ca47a1fe9bf939055c5fada1c13cd"
+      "bytes": 1353,
+      "sha256": "07fed37f7651a3896daa9ee495ec5c4b9ac12bf310277da6d42fd0b5aa7d1410"
+    },
+    {
+      "path": "docs/VERIFICATION_SCOPE_2026-11-28.md",
+      "bytes": 2808,
+      "sha256": "5ae6692de321f5035a0727941bec2ebf3b09d280b125927d28e8fe985fef3a7f"
     },
     {
       "path": "figures/Figure_1_participant_flow.pdf",
@@ -230,6 +243,11 @@
       "path": "figures/Figure_S4_sensitivity_LR.tiff",
       "bytes": 183508,
       "sha256": "b1b3030c0fc9aa4b2ef878cb9bae6b9df076a6fc2582ca007911e428d2e1a8a3"
+    },
+    {
+      "path": "provenance/EDITORIAL_AGGREGATE_CHECK_2026-11-28.json",
+      "bytes": 1429,
+      "sha256": "733cb6a495b11cc745c23145f51633d305c0f3c54650f8f0c1954a611281f1cb"
     },
     {
       "path": "provenance/RELEASE_PROVENANCE.json",

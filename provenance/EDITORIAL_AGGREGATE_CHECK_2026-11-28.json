@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-28",
+  "scope": "AI-assisted read-only consistency check of archived public data; no raw-data retrieval, model refitting, participant-level comparison or independent human scientific validation",
+  "archived_baseline_files_hashed": 53,
+  "corrected_release_files_hashed": 56,
+  "aggregate_metric_checks": 188,
+  "analysis_conditions": 37,
+  "institution_evaluations": 626,
+  "cohort": {
+    "n": 830,
+    "asd": 376,
+    "controls": 454,
+    "institution_groups": 17
+  },
+  "additional_checks": {
+    "confusion_matrix_totals": 626,
+    "derived_confusion_metrics": 2504,
+    "main_figures": 4,
+    "supplementary_figures": 4,
+    "supplementary_csv_tables": 10
+  },
+  "primary_combined_minus_reference": {
+    "LR": {
+      "auc_difference": 0.1255272403679345,
+      "exploratory_holm_p": 0.002655029296875
+    },
+    "SVM": {
+      "auc_difference": 0.11089452431516406,
+      "exploratory_holm_p": 0.134185791015625
+    },
+    "RF": {
+      "auc_difference": 0.09259604416855949,
+      "exploratory_holm_p": 0.134185791015625
+    }
+  },
+  "2490_LR_prediction_recheck": "not verified from supplied files; fresh refit and comparison log unavailable in supplied attachments",
+  "pilot_notebook": "seven cells; code cells have no stored execution outputs",
+  "attribution": "This report describes an AI-assisted editorial consistency audit performed during the revision, not the original study execution."
+}
